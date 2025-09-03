@@ -1,0 +1,18 @@
+{
+  "system": {
+    "nickname": "Hognose Herpstat 2"
+  },
+  "output1": {
+    "outputnickname": "Heat Only",
+    "probereadingTEMP": 82.0,
+    "poweroutput": 100,
+    "poweroutputLIMIT": 100,
+    "currentsetting": 85.0
+  },
+  "output2": {
+    "outputnickname": "Light",
+    "probereadingTEMPMIN": 0.0,
+    "poweroutput": 80,
+    "poweroutputLIMIT": 100
+  }
+}
